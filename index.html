@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Henry Chen, full-stack software engineer focused on AI. Experience, projects and resume.">
+<title>Henry Chen | Full-stack software engineer</title>
+<meta name="claude:search" content="Portfolio of Henry Chen, a full-stack software engineer focused on AI. Dark, game HUD style page with project quest cards, experience, a resume download and a spot-the-bug code review challenge.">
+<style>
+:root{--bg:#0e1117;--panel:#161b24;--line:#2d3544;--text:#e8ecf4;--muted:#a3adbf;--accent:#5eead4;--on-accent:#06201c;--warn:#fbbf24;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+:root[data-theme="light"]{--bg:#f6f7f9;--panel:#fff;--line:#cfd5df;--text:#151a23;--muted:#4b5567;--accent:#0f6f67;--on-accent:#fff;--warn:#8a5a00}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}section{padding:56px 0;border-top:1px solid var(--line)}
+h1{font-size:clamp(2rem,6vw,3.25rem);line-height:1.15;margin:.2em 0}h2{font-size:1.5rem;margin:0 0 24px}h3{margin:0;font-size:1.15rem}
+.mono{font-family:var(--mono);font-size:.82rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.skip{position:absolute;left:-999px;top:8px}.skip:focus{left:8px;z-index:9;background:var(--panel);padding:8px}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding-top:10px;padding-bottom:10px}
+.bar nav{margin-right:auto}.bar nav{display:flex;flex-wrap:wrap;gap:4px 16px}.bar nav a{font-family:var(--mono);font-size:.85rem;color:var(--text);text-decoration:none;padding:4px 0}.bar nav a:hover{color:var(--accent)}
+button,.btn{font:inherit;cursor:pointer;background:transparent;color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 16px;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{border-color:var(--accent)}.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+#theme,#motion{font-size:.85rem;padding:4px 10px}
+.still .cloud{animation-play-state:paused}@media (prefers-reduced-motion:reduce){#motion{display:none}.cloud{display:none}}
+@media (max-width:640px){header{position:static}}
+</style>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<nav aria-label="Main"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<button id="motion" type="button">Pause clouds</button>
+<button id="theme" type="button">Light mode</button>
+</div></header>
+<main id="main">
+<style>
+:root{--cloud:#2c3854;--far:#1b2740;--near:#161b24;--star:#c9d4ee;--orb:#fde68a}
+:root[data-theme="light"]{--cloud:#fff;--far:#b9dcc8;--near:#7fbf9b;--star:transparent;--orb:#fbbf24}
+.stage{position:relative;overflow:hidden;padding-bottom:70px}.stage .hero{position:relative;z-index:1;max-width:960px;margin:0 auto;padding-left:20px;padding-right:20px}
+:root[data-theme="light"] .stage{background:#d9eefc}:root[data-theme="light"] .stage .lead,:root[data-theme="light"] .stage .mono{color:#2f3a4d}
+.sky{position:absolute;inset:0;pointer-events:none}.sky svg{position:absolute}
+.stars{inset:0;width:100%;height:75%;fill:var(--star);opacity:.6}.moon{width:56px;top:28px;right:6%}.orb{fill:var(--orb)}
+.cl{fill:var(--cloud)}.cloud{animation:drift 70s linear infinite}.c1{width:150px;top:8%;animation-delay:-10s}.c2{width:96px;top:48%;animation-delay:-38s;animation-duration:95s}.c3{width:120px;top:70%;animation-delay:-60s;animation-duration:80s}
+@keyframes drift{from{left:-160px}to{left:100%}}
+.hills{left:0;bottom:0;width:100%;height:90px}.far{fill:var(--far)}.near{fill:var(--near)}
+#experience{border-top:0}
+.sky .stars{opacity:.4}
+.art{width:100%;height:auto;background:var(--bg);border:1px solid var(--line)}
+</style>
+<div class="stage">
+<div class="sky" aria-hidden="true"><svg class="stars" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMin slice" shape-rendering="crispEdges"><rect x="492" y="54" width="4" height="4"/><rect x="606" y="246" width="4" height="4"/><rect x="72" y="24" width="4" height="4"/><rect x="822" y="36" width="4" height="4"/><rect x="558" y="222" width="4" height="4"/><rect x="84" y="192" width="4" height="4"/><rect x="324" y="12" width="4" height="4"/><rect x="132" y="162" width="4" height="4"/><rect x="642" y="24" width="4" height="4"/><rect x="366" y="30" width="4" height="4"/><rect x="846" y="162" width="4" height="4"/><rect x="90" y="216" width="4" height="4"/><rect x="186" y="84" width="4" height="4"/><rect x="966" y="240" width="4" height="4"/><rect x="894" y="18" width="4" height="4"/><rect x="882" y="222" width="4" height="4"/><rect x="606" y="18" width="4" height="4"/><rect x="336" y="12" width="4" height="4"/><rect x="852" y="48" width="4" height="4"/><rect x="444" y="156" width="4" height="4"/><rect x="216" y="204" width="4" height="4"/><rect x="180" y="216" width="4" height="4"/><rect x="468" y="210" width="4" height="4"/><rect x="1044" y="66" width="4" height="4"/><rect x="156" y="222" width="4" height="4"/><rect x="876" y="240" width="4" height="4"/><rect x="288" y="138" width="4" height="4"/><rect x="144" y="210" width="4" height="4"/><rect x="1092" y="24" width="4" height="4"/><rect x="864" y="18" width="4" height="4"/><rect x="948" y="78" width="4" height="4"/><rect x="762" y="258" width="4" height="4"/><rect x="816" y="162" width="4" height="4"/><rect x="1188" y="120" width="4" height="4"/><rect x="714" y="222" width="4" height="4"/><rect x="696" y="138" width="4" height="4"/><rect x="456" y="90" width="4" height="4"/><rect x="276" y="264" width="4" height="4"/><rect x="1194" y="90" width="4" height="4"/><rect x="120" y="216" width="4" height="4"/><rect x="456" y="198" width="4" height="4"/><rect x="756" y="126" width="4" height="4"/><rect x="1116" y="168" width="4" height="4"/><rect x="438" y="228" width="4" height="4"/><rect x="108" y="42" width="4" height="4"/><rect x="786" y="156" width="4" height="4"/><rect x="252" y="288" width="4" height="4"/><rect x="522" y="54" width="4" height="4"/><rect x="750" y="156" width="4" height="4"/><rect x="60" y="252" width="4" height="4"/><rect x="114" y="288" width="4" height="4"/><rect x="852" y="216" width="4" height="4"/><rect x="480" y="126" width="4" height="4"/><rect x="1062" y="132" width="4" height="4"/><rect x="912" y="186" width="4" height="4"/><rect x="888" y="174" width="4" height="4"/><rect x="102" y="30" width="4" height="4"/><rect x="414" y="180" width="4" height="4"/><rect x="1068" y="252" width="4" height="4"/><rect x="96" y="18" width="4" height="4"/></svg><svg class="moon" viewBox="0 0 64 64" aria-hidden="true" shape-rendering="crispEdges"><rect class="orb" x="16" y="0" width="8" height="8"/><rect class="orb" x="24" y="0" width="8" height="8"/><rect class="orb" x="32" y="0" width="8" height="8"/><rect class="orb" x="40" y="0" width="8" height="8"/><rect class="orb" x="8" y="8" width="8" height="8"/><rect class="orb" x="16" y="8" width="8" height="8"/><rect class="orb" x="24" y="8" width="8" height="8"/><rect class="orb" x="32" y="8" width="8" height="8"/><rect class="orb" x="40" y="8" width="8" height="8"/><rect class="orb" x="48" y="8" width="8" height="8"/><rect class="orb" x="0" y="16" width="8" height="8"/><rect class="orb" x="8" y="16" width="8" height="8"/><rect class="orb" x="16" y="16" width="8" height="8"/><rect class="orb" x="40" y="16" width="8" height="8"/><rect class="orb" x="48" y="16" width="8" height="8"/><rect class="orb" x="56" y="16" width="8" height="8"/><rect class="orb" x="0" y="24" width="8" height="8"/><rect class="orb" x="8" y="24" width="8" height="8"/><rect class="orb" x="16" y="24" width="8" height="8"/><rect class="orb" x="24" y="24" width="8" height="8"/><rect class="orb" x="32" y="24" width="8" height="8"/><rect class="orb" x="40" y="24" width="8" height="8"/><rect class="orb" x="48" y="24" width="8" height="8"/><rect class="orb" x="56" y="24" width="8" height="8"/><rect class="orb" x="0" y="32" width="8" height="8"/><rect class="orb" x="8" y="32" width="8" height="8"/><rect class="orb" x="16" y="32" width="8" height="8"/><rect class="orb" x="24" y="32" width="8" height="8"/><rect class="orb" x="32" y="32" width="8" height="8"/><rect class="orb" x="48" y="32" width="8" height="8"/><rect class="orb" x="56" y="32" width="8" height="8"/><rect class="orb" x="0" y="40" width="8" height="8"/><rect class="orb" x="8" y="40" width="8" height="8"/><rect class="orb" x="16" y="40" width="8" height="8"/><rect class="orb" x="24" y="40" width="8" height="8"/><rect class="orb" x="32" y="40" width="8" height="8"/><rect class="orb" x="40" y="40" width="8" height="8"/><rect class="orb" x="48" y="40" width="8" height="8"/><rect class="orb" x="56" y="40" width="8" height="8"/><rect class="orb" x="8" y="48" width="8" height="8"/><rect class="orb" x="16" y="48" width="8" height="8"/><rect class="orb" x="24" y="48" width="8" height="8"/><rect class="orb" x="32" y="48" width="8" height="8"/><rect class="orb" x="40" y="48" width="8" height="8"/><rect class="orb" x="48" y="48" width="8" height="8"/><rect class="orb" x="16" y="56" width="8" height="8"/><rect class="orb" x="24" y="56" width="8" height="8"/><rect class="orb" x="32" y="56" width="8" height="8"/><rect class="orb" x="40" y="56" width="8" height="8"/></svg><svg class="cloud c1" viewBox="0 0 112 40" aria-hidden="true" shape-rendering="crispEdges"><rect class="cl" x="32" y="0" width="8" height="8"/><rect class="cl" x="40" y="0" width="8" height="8"/><rect class="cl" x="48" y="0" width="8" height="8"/><rect class="cl" x="56" y="0" width="8" height="8"/><rect class="cl" x="16" y="8" width="8" height="8"/><rect class="cl" x="24" y="8" width="8" height="8"/><rect class="cl" x="32" y="8" width="8" height="8"/><rect class="cl" x="40" y="8" width="8" height="8"/><rect class="cl" x="48" y="8" width="8" height="8"/><rect class="cl" x="56" y="8" width="8" height="8"/><rect class="cl" x="64" y="8" width="8" height="8"/><rect class="cl" x="72" y="8" width="8" height="8"/><rect class="cl" x="88" y="8" width="8" height="8"/><rect class="cl" x="96" y="8" width="8" height="8"/><rect class="cl" x="0" y="16" width="8" height="8"/><rect class="cl" x="8" y="16" width="8" height="8"/><rect class="cl" x="16" y="16" width="8" height="8"/><rect class="cl" x="24" y="16" width="8" height="8"/><rect class="cl" x="32" y="16" width="8" height="8"/><rect class="cl" x="40" y="16" width="8" height="8"/><rect class="cl" x="48" y="16" width="8" height="8"/><rect class="cl" x="56" y="16" width="8" height="8"/><rect class="cl" x="64" y="16" width="8" height="8"/><rect class="cl" x="72" y="16" width="8" height="8"/><rect class="cl" x="80" y="16" width="8" height="8"/><rect class="cl" x="88" y="16" width="8" height="8"/><rect class="cl" x="96" y="16" width="8" height="8"/><rect class="cl" x="104" y="16" width="8" height="8"/><rect class="cl" x="0" y="24" width="8" height="8"/><rect class="cl" x="8" y="24" width="8" height="8"/><rect class="cl" x="16" y="24" width="8" height="8"/><rect class="cl" x="24" y="24" width="8" height="8"/><rect class="cl" x="32" y="24" width="8" height="8"/><rect class="cl" x="40" y="24" width="8" height="8"/><rect class="cl" x="48" y="24" width="8" height="8"/><rect class="cl" x="56" y="24" width="8" height="8"/><rect class="cl" x="64" y="24" width="8" height="8"/><rect class="cl" x="72" y="24" width="8" height="8"/><rect class="cl" x="80" y="24" width="8" height="8"/><rect class="cl" x="88" y="24" width="8" height="8"/><rect class="cl" x="96" y="24" width="8" height="8"/><rect class="cl" x="104" y="24" width="8" height="8"/><rect class="cl" x="8" y="32" width="8" height="8"/><rect class="cl" x="16" y="32" width="8" height="8"/><rect class="cl" x="24" y="32" width="8" height="8"/><rect class="cl" x="32" y="32" width="8" height="8"/><rect class="cl" x="40" y="32" width="8" height="8"/><rect class="cl" x="48" y="32" width="8" height="8"/><rect class="cl" x="56" y="32" width="8" height="8"/><rect class="cl" x="64" y="32" width="8" height="8"/><rect class="cl" x="72" y="32" width="8" height="8"/><rect class="cl" x="80" y="32" width="8" height="8"/><rect class="cl" x="88" y="32" width="8" height="8"/><rect class="cl" x="96" y="32" width="8" height="8"/></svg><svg class="cloud c2" viewBox="0 0 112 40" aria-hidden="true" shape-rendering="crispEdges"><rect class="cl" x="32" y="0" width="8" height="8"/><rect class="cl" x="40" y="0" width="8" height="8"/><rect class="cl" x="48" y="0" width="8" height="8"/><rect class="cl" x="56" y="0" width="8" height="8"/><rect class="cl" x="16" y="8" width="8" height="8"/><rect class="cl" x="24" y="8" width="8" height="8"/><rect class="cl" x="32" y="8" width="8" height="8"/><rect class="cl" x="40" y="8" width="8" height="8"/><rect class="cl" x="48" y="8" width="8" height="8"/><rect class="cl" x="56" y="8" width="8" height="8"/><rect class="cl" x="64" y="8" width="8" height="8"/><rect class="cl" x="72" y="8" width="8" height="8"/><rect class="cl" x="88" y="8" width="8" height="8"/><rect class="cl" x="96" y="8" width="8" height="8"/><rect class="cl" x="0" y="16" width="8" height="8"/><rect class="cl" x="8" y="16" width="8" height="8"/><rect class="cl" x="16" y="16" width="8" height="8"/><rect class="cl" x="24" y="16" width="8" height="8"/><rect class="cl" x="32" y="16" width="8" height="8"/><rect class="cl" x="40" y="16" width="8" height="8"/><rect class="cl" x="48" y="16" width="8" height="8"/><rect class="cl" x="56" y="16" width="8" height="8"/><rect class="cl" x="64" y="16" width="8" height="8"/><rect class="cl" x="72" y="16" width="8" height="8"/><rect class="cl" x="80" y="16" width="8" height="8"/><rect class="cl" x="88" y="16" width="8" height="8"/><rect class="cl" x="96" y="16" width="8" height="8"/><rect class="cl" x="104" y="16" width="8" height="8"/><rect class="cl" x="0" y="24" width="8" height="8"/><rect class="cl" x="8" y="24" width="8" height="8"/><rect class="cl" x="16" y="24" width="8" height="8"/><rect class="cl" x="24" y="24" width="8" height="8"/><rect class="cl" x="32" y="24" width="8" height="8"/><rect class="cl" x="40" y="24" width="8" height="8"/><rect class="cl" x="48" y="24" width="8" height="8"/><rect class="cl" x="56" y="24" width="8" height="8"/><rect class="cl" x="64" y="24" width="8" height="8"/><rect class="cl" x="72" y="24" width="8" height="8"/><rect class="cl" x="80" y="24" width="8" height="8"/><rect class="cl" x="88" y="24" width="8" height="8"/><rect class="cl" x="96" y="24" width="8" height="8"/><rect class="cl" x="104" y="24" width="8" height="8"/><rect class="cl" x="8" y="32" width="8" height="8"/><rect class="cl" x="16" y="32" width="8" height="8"/><rect class="cl" x="24" y="32" width="8" height="8"/><rect class="cl" x="32" y="32" width="8" height="8"/><rect class="cl" x="40" y="32" width="8" height="8"/><rect class="cl" x="48" y="32" width="8" height="8"/><rect class="cl" x="56" y="32" width="8" height="8"/><rect class="cl" x="64" y="32" width="8" height="8"/><rect class="cl" x="72" y="32" width="8" height="8"/><rect class="cl" x="80" y="32" width="8" height="8"/><rect class="cl" x="88" y="32" width="8" height="8"/><rect class="cl" x="96" y="32" width="8" height="8"/></svg><svg class="cloud c3" viewBox="0 0 112 40" aria-hidden="true" shape-rendering="crispEdges"><rect class="cl" x="32" y="0" width="8" height="8"/><rect class="cl" x="40" y="0" width="8" height="8"/><rect class="cl" x="48" y="0" width="8" height="8"/><rect class="cl" x="56" y="0" width="8" height="8"/><rect class="cl" x="16" y="8" width="8" height="8"/><rect class="cl" x="24" y="8" width="8" height="8"/><rect class="cl" x="32" y="8" width="8" height="8"/><rect class="cl" x="40" y="8" width="8" height="8"/><rect class="cl" x="48" y="8" width="8" height="8"/><rect class="cl" x="56" y="8" width="8" height="8"/><rect class="cl" x="64" y="8" width="8" height="8"/><rect class="cl" x="72" y="8" width="8" height="8"/><rect class="cl" x="88" y="8" width="8" height="8"/><rect class="cl" x="96" y="8" width="8" height="8"/><rect class="cl" x="0" y="16" width="8" height="8"/><rect class="cl" x="8" y="16" width="8" height="8"/><rect class="cl" x="16" y="16" width="8" height="8"/><rect class="cl" x="24" y="16" width="8" height="8"/><rect class="cl" x="32" y="16" width="8" height="8"/><rect class="cl" x="40" y="16" width="8" height="8"/><rect class="cl" x="48" y="16" width="8" height="8"/><rect class="cl" x="56" y="16" width="8" height="8"/><rect class="cl" x="64" y="16" width="8" height="8"/><rect class="cl" x="72" y="16" width="8" height="8"/><rect class="cl" x="80" y="16" width="8" height="8"/><rect class="cl" x="88" y="16" width="8" height="8"/><rect class="cl" x="96" y="16" width="8" height="8"/><rect class="cl" x="104" y="16" width="8" height="8"/><rect class="cl" x="0" y="24" width="8" height="8"/><rect class="cl" x="8" y="24" width="8" height="8"/><rect class="cl" x="16" y="24" width="8" height="8"/><rect class="cl" x="24" y="24" width="8" height="8"/><rect class="cl" x="32" y="24" width="8" height="8"/><rect class="cl" x="40" y="24" width="8" height="8"/><rect class="cl" x="48" y="24" width="8" height="8"/><rect class="cl" x="56" y="24" width="8" height="8"/><rect class="cl" x="64" y="24" width="8" height="8"/><rect class="cl" x="72" y="24" width="8" height="8"/><rect class="cl" x="80" y="24" width="8" height="8"/><rect class="cl" x="88" y="24" width="8" height="8"/><rect class="cl" x="96" y="24" width="8" height="8"/><rect class="cl" x="104" y="24" width="8" height="8"/><rect class="cl" x="8" y="32" width="8" height="8"/><rect class="cl" x="16" y="32" width="8" height="8"/><rect class="cl" x="24" y="32" width="8" height="8"/><rect class="cl" x="32" y="32" width="8" height="8"/><rect class="cl" x="40" y="32" width="8" height="8"/><rect class="cl" x="48" y="32" width="8" height="8"/><rect class="cl" x="56" y="32" width="8" height="8"/><rect class="cl" x="64" y="32" width="8" height="8"/><rect class="cl" x="72" y="32" width="8" height="8"/><rect class="cl" x="80" y="32" width="8" height="8"/><rect class="cl" x="88" y="32" width="8" height="8"/><rect class="cl" x="96" y="32" width="8" height="8"/></svg><svg class="hills" viewBox="0 0 1200 120" preserveAspectRatio="none" shape-rendering="crispEdges"><g class="far"><rect x="0" y="38" width="24" height="82"/><rect x="24" y="50" width="24" height="70"/><rect x="48" y="62" width="24" height="58"/><rect x="72" y="50" width="24" height="70"/><rect x="96" y="50" width="24" height="70"/><rect x="120" y="62" width="24" height="58"/><rect x="144" y="62" width="24" height="58"/><rect x="168" y="74" width="24" height="46"/><rect x="192" y="86" width="24" height="34"/><rect x="216" y="74" width="24" height="46"/><rect x="240" y="86" width="24" height="34"/><rect x="264" y="74" width="24" height="46"/><rect x="288" y="74" width="24" height="46"/><rect x="312" y="74" width="24" height="46"/><rect x="336" y="86" width="24" height="34"/><rect x="360" y="74" width="24" height="46"/><rect x="384" y="62" width="24" height="58"/><rect x="408" y="74" width="24" height="46"/><rect x="432" y="74" width="24" height="46"/><rect x="456" y="86" width="24" height="34"/><rect x="480" y="86" width="24" height="34"/><rect x="504" y="86" width="24" height="34"/><rect x="528" y="86" width="24" height="34"/><rect x="552" y="86" width="24" height="34"/><rect x="576" y="74" width="24" height="46"/><rect x="600" y="62" width="24" height="58"/><rect x="624" y="74" width="24" height="46"/><rect x="648" y="62" width="24" height="58"/><rect x="672" y="74" width="24" height="46"/><rect x="696" y="74" width="24" height="46"/><rect x="720" y="86" width="24" height="34"/><rect x="744" y="74" width="24" height="46"/><rect x="768" y="86" width="24" height="34"/><rect x="792" y="74" width="24" height="46"/><rect x="816" y="62" width="24" height="58"/><rect x="840" y="74" width="24" height="46"/><rect x="864" y="62" width="24" height="58"/><rect x="888" y="62" width="24" height="58"/><rect x="912" y="50" width="24" height="70"/><rect x="936" y="50" width="24" height="70"/><rect x="960" y="50" width="24" height="70"/><rect x="984" y="62" width="24" height="58"/><rect x="1008" y="74" width="24" height="46"/><rect x="1032" y="74" width="24" height="46"/><rect x="1056" y="86" width="24" height="34"/><rect x="1080" y="86" width="24" height="34"/><rect x="1104" y="86" width="24" height="34"/><rect x="1128" y="86" width="24" height="34"/><rect x="1152" y="86" width="24" height="34"/><rect x="1176" y="86" width="24" height="34"/></g><g class="near"><rect x="0" y="88" width="24" height="32"/><rect x="24" y="100" width="24" height="20"/><rect x="48" y="100" width="24" height="20"/><rect x="72" y="100" width="24" height="20"/><rect x="96" y="112" width="24" height="8"/><rect x="120" y="112" width="24" height="8"/><rect x="144" y="100" width="24" height="20"/><rect x="168" y="88" width="24" height="32"/><rect x="192" y="100" width="24" height="20"/><rect x="216" y="100" width="24" height="20"/><rect x="240" y="112" width="24" height="8"/><rect x="264" y="112" width="24" height="8"/><rect x="288" y="100" width="24" height="20"/><rect x="312" y="88" width="24" height="32"/><rect x="336" y="88" width="24" height="32"/><rect x="360" y="88" width="24" height="32"/><rect x="384" y="76" width="24" height="44"/><rect x="408" y="64" width="24" height="56"/><rect x="432" y="76" width="24" height="44"/><rect x="456" y="88" width="24" height="32"/><rect x="480" y="100" width="24" height="20"/><rect x="504" y="88" width="24" height="32"/><rect x="528" y="100" width="24" height="20"/><rect x="552" y="100" width="24" height="20"/><rect x="576" y="100" width="24" height="20"/><rect x="600" y="112" width="24" height="8"/><rect x="624" y="112" width="24" height="8"/><rect x="648" y="112" width="24" height="8"/><rect x="672" y="112" width="24" height="8"/><rect x="696" y="100" width="24" height="20"/><rect x="720" y="112" width="24" height="8"/><rect x="744" y="100" width="24" height="20"/><rect x="768" y="112" width="24" height="8"/><rect x="792" y="100" width="24" height="20"/><rect x="816" y="88" width="24" height="32"/><rect x="840" y="76" width="24" height="44"/><rect x="864" y="64" width="24" height="56"/><rect x="888" y="64" width="24" height="56"/><rect x="912" y="76" width="24" height="44"/><rect x="936" y="64" width="24" height="56"/><rect x="960" y="64" width="24" height="56"/><rect x="984" y="64" width="24" height="56"/><rect x="1008" y="64" width="24" height="56"/><rect x="1032" y="76" width="24" height="44"/><rect x="1056" y="64" width="24" height="56"/><rect x="1080" y="76" width="24" height="44"/><rect x="1104" y="64" width="24" height="56"/><rect x="1128" y="76" width="24" height="44"/><rect x="1152" y="76" width="24" height="44"/><rect x="1176" y="76" width="24" height="44"/></g></svg></div>
+<div class="hero">
+<div>
+<p class="mono">Brooklyn, NY</p>
+<h1>Henry Chen</h1>
+<h2>Full-stack software engineer, focused on AI.</h2>
+<p class="lead">I build web apps with Angular, React and Python, and I test where AI-written code goes wrong.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">View projects</a>
+<a class="btn" id="resume" href="resume.pdf" download="Henry-Chen-Resume.pdf">Download resume</a>
+<a class="btn" href="https://github.com/Henryvichen">GitHub</a>
+<a class="btn" href="https://www.linkedin.com/in/henryvichen/">LinkedIn</a>
+</div>
+<p id="resume-msg" class="mono" aria-live="polite"></p>
+</div>
+</div>
+</div>
+<div class="wrap">
+
+<style>
+.hero{display:flex;gap:40px;align-items:center;justify-content:space-between;padding:64px 0}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:34em}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.photo{flex:none;width:200px;height:200px;border:2px dashed var(--accent);border-radius:16px;display:grid;place-content:center;text-align:center}
+.photo b{font-size:2.5rem}.photo .mono{padding:0 8px;font-size:.75rem}
+@media (max-width:720px){.hero{flex-direction:column-reverse;align-items:flex-start;padding:40px 0}.photo{width:140px;height:140px}}
+</style>
+<style>
+.meta{margin:0 0 12px}li{margin-bottom:6px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.skills div{background:var(--panel);border:1px solid var(--line);padding:16px}.skills p{margin:6px 0 0}
+</style>
+<section id="experience" aria-labelledby="h-exp">
+<h2 id="h-exp">Experience</h2>
+<h3>AI Trainer (Software Engineering), Handshake AI Fellowship</h3>
+<p class="mono meta">Contract · July 2026 to present</p>
+<ul>
+<li>Run, debug and compare AI-generated Python and JavaScript for correctness, efficiency and readability.</li>
+<li>Write tricky coding prompts, reference solutions and scoring rubrics to find where models slip.</li>
+<li>Rank model responses, correct factual and reasoning errors, and explain why one answer beats another.</li>
+</ul>
+<h3>Software Engineer, Game Data Pros</h3>
+<p class="mono meta">October 2023 to April 2025</p>
+<ul>
+<li>Built Angular and Python/FastAPI tools for in-game store management and cross-promotion targeting.</li>
+<li>Led ad-format improvements with cross-functional teams that enabled A/B testing and cut experimentation time by about 40%.</li>
+<li>Built PostgreSQL segmentation features that let marketing teams target 100K+ player records.</li>
+<li>Wrote a validation script to check compatibility across 10+ game integrations.</li>
+<li>Managed releases with GitHub and Jenkins, supported automated testing and AWS Lambda deployment, and updated release instructions.</li>
+</ul>
+</section>
+<style>
+.quests{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.quest{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);padding:20px;display:flex;flex-direction:column;gap:10px}
+.quest.side{border-top-color:var(--warn)}.quest p{margin:0}.quest a{margin-top:auto}
+</style>
+<section id="projects" aria-labelledby="h-projects">
+<h2 id="h-projects">Projects</h2>
+<div class="quests">
+<article class="quest"><p class="mono">Main quest</p><svg class="art" viewBox="0 0 160 72" aria-hidden="true" shape-rendering="crispEdges"><rect x="24" y="44" width="12" height="16" fill="#2dd4bf"/><rect x="44" y="32" width="12" height="28" fill="#2dd4bf"/><rect x="64" y="38" width="12" height="22" fill="#2dd4bf"/><rect x="84" y="20" width="12" height="40" fill="#2dd4bf"/><rect x="104" y="26" width="12" height="34" fill="#2dd4bf"/><rect x="124" y="10" width="12" height="50" fill="#2dd4bf"/><rect x="16" y="62" width="130" height="2" fill="#8b95a8"/></svg><h3>DevPulse</h3><p>Paste a public GitHub repo and get a readable picture of its health: activity, contributors, commits and releases, plus a score with every rule shown.</p><p class="mono">React · TypeScript · Python · FastAPI</p><a href="https://github.com/Henryvichen/devpulse">View DevPulse code</a></article>
+<article class="quest side"><p class="mono">Side quest</p><svg class="art" viewBox="0 0 160 72" aria-hidden="true" shape-rendering="crispEdges"><rect x="50" y="30" width="60" height="34" fill="#a3adbf"/><rect x="42" y="18" width="16" height="46" fill="#a3adbf"/><rect x="102" y="18" width="16" height="46" fill="#a3adbf"/><rect x="42" y="12" width="4" height="6" fill="#a3adbf"/><rect x="54" y="12" width="4" height="6" fill="#a3adbf"/><rect x="102" y="12" width="4" height="6" fill="#a3adbf"/><rect x="114" y="12" width="4" height="6" fill="#a3adbf"/><rect x="66" y="24" width="6" height="6" fill="#a3adbf"/><rect x="88" y="24" width="6" height="6" fill="#a3adbf"/><rect x="72" y="46" width="16" height="18" fill="#b45309"/><rect x="78" y="8" width="2" height="22" fill="#a3adbf"/><rect x="80" y="8" width="14" height="8" fill="#fbbf24"/></svg><h3>Code Reforge</h3><p>A cozy fantasy game for developers getting back into coding. Take on quests, earn XP and rebuild your town along with your confidence. Early version: frontend only, with one starter quest.</p><p class="mono">React · TypeScript · Vite</p><a href="https://github.com/Henryvichen/code-reforge">View Code Reforge code</a></article>
+<article class="quest side"><p class="mono">Side quest</p><svg class="art" viewBox="0 0 160 72" aria-hidden="true" shape-rendering="crispEdges"><rect x="18" y="24" width="22" height="22" fill="#5eead4"/><text x="29" y="40" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#06201c">Q</text><rect x="44" y="24" width="22" height="22" fill="#a3adbf"/><text x="55" y="40" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#06201c">U</text><rect x="70" y="24" width="22" height="22" fill="#fbbf24"/><text x="81" y="40" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#06201c">E</text><rect x="96" y="24" width="22" height="22" fill="#a3adbf"/><text x="107" y="40" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#06201c">S</text><rect x="122" y="24" width="22" height="22" fill="#5eead4"/><text x="133" y="40" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold" fill="#06201c">T</text></svg><h3>Word Sprint</h3><p>A Wordle-style game with daily words across five categories. The backend scores guesses in two passes so repeated letters are handled correctly. Built with AI help for scaffolding and iteration, then refined by me.</p><p class="mono">React · TypeScript · Python · FastAPI</p><a href="https://github.com/Henryvichen/word-sprint">View Word Sprint code</a></article>
+</div>
+</section>
+
+<section aria-labelledby="h-skills">
+<h2 id="h-skills">Skills</h2>
+<div class="skills">
+<div><h3>Languages</h3><p>Python, TypeScript, JavaScript, SQL, HTML, CSS</p></div>
+<div><h3>Frameworks and data</h3><p>React, Angular, FastAPI, Node.js, Express, PostgreSQL, REST APIs</p></div>
+<div><h3>Tools and testing</h3><p>Git, GitHub, Docker, Jenkins, AWS Lambda, DBeaver, Jest, Mocha, Chai</p></div>
+<div><h3>AI</h3><p>LLM evaluation, prompt and rubric design, output validation</p></div>
+</div>
+</section>
+<section aria-labelledby="h-edu">
+<h2 id="h-edu">Education</h2>
+<h3>Software Engineering Program certificate, Thinkful</h3>
+<p class="mono meta">March 2023</p>
+<h3>B.A. in Psychology, Hunter College</h3>
+<p class="mono meta">May 2018</p>
+</section>
+<section id="about" aria-labelledby="h-about">
+<h2 id="h-about">About</h2>
+<p>Hey, I'm Henry! I'm a Brooklyn-based software engineer who loves building things and figuring out how they work. I studied psychology at Hunter College, and that fascination with how people think still shapes how I approach design.</p>
+<p>I went from a coding bootcamp to building experimentation tools for games, and more recently into testing AI-written code. I'm happiest when I'm solving an interesting problem or turning an idea into something real. When I'm not coding, you'll find me gaming, working out or watching anime.</p>
+</section>
+<section id="contact" aria-labelledby="h-contact">
+<h2 id="h-contact">Contact</h2>
+<p>Got a role or a project in mind, or just want to talk games? Say hi: <a href="mailto:henryvichen@gmail.com">henryvichen@gmail.com</a></p>
+</section>
+</div>
+</main>
+
+<script>
+const root=document.documentElement, themeBtn=document.getElementById('theme');
+function setTheme(t){root.dataset.theme=t;themeBtn.textContent=t==='light'?'Dark mode':'Light mode';}
+try{setTheme(localStorage.getItem('theme')==='light'?'light':'dark')}catch{setTheme('dark')}
+themeBtn.onclick=()=>{const t=root.dataset.theme==='light'?'dark':'light';setTheme(t);try{localStorage.setItem('theme',t)}catch{}};
+
+const motion=document.getElementById('motion');
+motion.onclick=()=>{const still=document.body.classList.toggle('still');motion.textContent=still?'Move clouds':'Pause clouds';};
+
+/* Inside a Claude artifact, plain download links are blocked, so use its download helper. Elsewhere the link works as normal. */
+let downloads=null;
+window.claude?.use?.('downloads').then(d=>downloads=d);
+document.getElementById('resume').addEventListener('click',async e=>{
+  if(!downloads)return;
+  e.preventDefault();
+  try{const r=await fetch('resume.pdf');if(!r.ok)throw 0;await downloads.save({filename:'Henry-Chen-Resume.pdf',data:await r.blob()});}
+  catch{document.getElementById('resume-msg').textContent='The resume was not saved. Please try again.';}
+});
+</script>
+</body>
+</html>
